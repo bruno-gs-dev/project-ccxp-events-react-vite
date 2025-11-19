@@ -1,50 +1,63 @@
-# React + TypeScript + Vite
+# CCXP Events
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
 
-Currently, two official plugins are available:
+This project is a simple React application designed to manage and display events. It features a tab-based interface that allows users to view a list of events and import event data from CSV and DOCX files. The application is built with modern web technologies, including React, Vite, TypeScript, and Tailwind CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- **Event Viewing:** A dedicated tab to display a list of events.
+- **File Import:** Functionality to import and parse data from `.csv` and `.docx` files.
+- **Tab-Based Navigation:** A simple and intuitive user interface with tabs for easy navigation between different sections.
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Getting Started
 
-- Configure the top-level `parserOptions` property like this:
+To get a local copy up and running, follow these simple steps.
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+### Prerequisites
+
+- **Node.js:** Make sure you have Node.js installed. You can download it from [nodejs.org](https://nodejs.org/).
+- **npm:** npm is included with the Node.js installation.
+
+### Installation
+
+1. **Clone the repository:**
+   ```sh
+   git clone https://github.com/your-username/ccxp-events.git
+   ```
+2. **Navigate to the project directory:**
+   ```sh
+   cd ccxp-events
+   ```
+3. **Install dependencies:**
+   ```sh
+   npm install
+   ```
+
+### Running the Application
+
+To run the application in development mode, use the following command:
+```sh
+npm run dev
 ```
+This will start the development server, and you can view the application by navigating to `http://localhost:5173` in your web browser.
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+## Available Scripts
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
+In the project directory, you can run the following scripts:
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+- `npm run dev`: Runs the app in development mode.
+- `npm run build`: Builds the app for production to the `dist` folder.
+- `npm run lint`: Lints the source code using ESLint.
+- `npm run preview`: Serves the production build locally for preview.
+
+## Technologies Used
+
+- **React:** A JavaScript library for building user interfaces.
+- **Vite:** A fast build tool and development server.
+- **TypeScript:** A statically typed superset of JavaScript.
+- **Tailwind CSS:** A utility-first CSS framework for rapid UI development.
+- **Axios:** A promise-based HTTP client for the browser and Node.js.
+- **React Icons:** A library of popular icon packs.
+- **React Tabs:** A library for creating accessible tab components.
+- **ESLint:** A tool for identifying and reporting on patterns found in ECMAScript/JavaScript code.
